@@ -1,12 +1,12 @@
 {
   "version": "1.3",
-  "build": 12,
+  "build": 13,
   "download_url": "https://raw.githubusercontent.com/ShineTools1333/ShineTracker/main/ShineTracker.zip",
   "installer_url": "https://raw.githubusercontent.com/ShineTools1333/ShineTracker/main/ShineTracker.pkg",
-  "installer_sha256": "8f141f1c7078d368bbd67e555b2fbe1887b2faeb7fbdded2b731f8d5b647556d",
+  "installer_sha256": "70b2cf0c6cd68fb68e43188f55d23eec6ed453b4b63e24ab613bc228b5779f2e",
   "release_notes": [
-    "Checks the saved profile on SHINE APPS_1 before restoring it.",
-    "Clears deleted profiles and opens setup to create or choose a profile.",
-    "Shows Profile when no profile is selected."
+    "Creates and switches profiles from the Profile button and opens the Log Viewer after profile creation.",
+    "Moves Profile to the top right, aligns the hours controls below, and matches Send Hours to the active profile color.",
+    "Restores button styling for Edit Hours and Reset Hours."
   ]
 }
