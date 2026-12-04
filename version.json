@@ -5,6 +5,7 @@
   "installer_url": "https://raw.githubusercontent.com/ShineTools1333/ShineTracker/main/ShineTracker.pkg",
   "installer_sha256": "c4a34609fcd7754544a2cfba901b100ef32c98c4c3e184ab336b0262e0c4be9a",
   "release_notes": [
+    "New User Profiles!",
     "Keeps the current workday and previous 13 calendar days of logs per profile.",
     "Automatically removes expired daily logs and their recovery copies.",
     "Checks build numbers for updates within the same app version."
