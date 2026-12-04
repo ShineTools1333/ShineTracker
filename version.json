@@ -1,11 +1,10 @@
 {
   "version": "1.3",
-  "build": 7,
+  "build": 11,
   "download_url": "https://raw.githubusercontent.com/ShineTools1333/ShineTracker/main/ShineTracker.zip",
   "installer_url": "https://raw.githubusercontent.com/ShineTools1333/ShineTracker/main/ShineTracker.pkg",
-  "installer_sha256": "5ef55be48789279702c0a56a01f9c18de5ce41cd2782ebdede707ad5c5567ea6",
+  "installer_sha256": "587d2244ff876f3e8c83db6447248b053529f8d886e42246991ba058d84c3544",
   "release_notes": [
-    "Removes the line behind the date controls while retaining the individual button outlines.",
-    "Keeps the menu-bar indicator steady during a tracking check."
+    "Adds subtle hover highlights to the date controls, profile badge, and other buttons and icons."
   ]
 }
