@@ -1,10 +1,12 @@
 {
   "version": "1.3",
-  "build": 19,
+  "build": 20,
   "download_url": "https://raw.githubusercontent.com/ShineTools1333/ShineTracker/main/ShineTracker.zip",
   "installer_url": "https://raw.githubusercontent.com/ShineTools1333/ShineTracker/main/ShineTracker.pkg",
-  "installer_sha256": "a3458453e51325ad81b280b535af79989d46741aa3dc3340a56eddccf3adda1b",
+  "installer_sha256": "f94eec0fdfae16984040cc6a8eaaa7d3042f5fce9e86dbbad923d1b170547d58",
   "release_notes": [
-    "Makes short After Effects and Premiere Pro sessions easier to distinguish on the time bars."
+    "Opens the Log Viewer in a smaller default window after install or update.",
+    "Enlarges the calendar icon and keeps its hover glow without a selection ring.",
+    "Renames the visible Profiles controls to Users and labels the user button."
   ]
 }
