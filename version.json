@@ -1,13 +1,11 @@
 {
   "version": "1.3",
-  "build": 2,
+  "build": 4,
   "download_url": "https://raw.githubusercontent.com/ShineTools1333/ShineTracker/main/ShineTracker.zip",
   "installer_url": "https://raw.githubusercontent.com/ShineTools1333/ShineTracker/main/ShineTracker.pkg",
-  "installer_sha256": "c4a34609fcd7754544a2cfba901b100ef32c98c4c3e184ab336b0262e0c4be9a",
+  "installer_sha256": "852c19bd824fd9ac848c5beb827c2c0b4a597904c2ec1ceec534e9d4595659e2",
   "release_notes": [
-    "New User Profiles!",
-    "Keeps the current workday and previous 13 calendar days of logs per profile.",
-    "Automatically removes expired daily logs and their recovery copies.",
-    "Checks build numbers for updates within the same app version."
+    "Tracks on SHINE APPS_1 when the share does not support byte-range locks.",
+    "Removes the extra hover background behind the profile name and date-navigation arrows."
   ]
 }
