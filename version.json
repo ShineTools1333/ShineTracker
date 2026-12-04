@@ -1,10 +1,12 @@
 {
   "version": "1.3",
-  "download_url": "https://raw.githubusercontent.com/ShineTools1333/ShineTracker/main/ShineTracker.zip",
+  "build": 2,
+  "download_url": "https://raw.githubusercontent.com/ShineTools1333/ShineTracker/main/ShineTracker-1.3-build-2.zip",
+  "installer_url": "https://raw.githubusercontent.com/ShineTools1333/ShineTracker/main/ShineTracker-1.3-build-2.pkg",
+  "installer_sha256": "c4a34609fcd7754544a2cfba901b100ef32c98c4c3e184ab336b0262e0c4be9a",
   "release_notes": [
-    "Adobe 2027 Compatability",
-    "Updated After Effects and Premiere Pro 2027 detection.",
-    "Recognizes the numbered Finder project layout and keeps shared-drive job labels.",
-    "Updated Premiere Pro startup tracking and kept After Effects metadata in 07_REFERENCE."
+    "Keeps the current workday and previous 13 calendar days of logs per profile.",
+    "Automatically removes expired daily logs and their recovery copies.",
+    "Checks build numbers for updates within the same app version."
   ]
 }
