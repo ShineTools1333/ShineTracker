@@ -1,8 +1,8 @@
 {
   "version": "1.3",
   "build": 2,
-  "download_url": "https://raw.githubusercontent.com/ShineTools1333/ShineTracker/main/ShineTracker-1.3-build-2.zip",
-  "installer_url": "https://raw.githubusercontent.com/ShineTools1333/ShineTracker/main/ShineTracker-1.3-build-2.pkg",
+  "download_url": "https://raw.githubusercontent.com/ShineTools1333/ShineTracker/main/ShineTracker.zip",
+  "installer_url": "https://raw.githubusercontent.com/ShineTools1333/ShineTracker/main/ShineTracker.pkg",
   "installer_sha256": "c4a34609fcd7754544a2cfba901b100ef32c98c4c3e184ab336b0262e0c4be9a",
   "release_notes": [
     "Keeps the current workday and previous 13 calendar days of logs per profile.",
