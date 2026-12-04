@@ -1,12 +1,10 @@
 {
   "version": "1.3",
-  "build": 20,
+  "build": 21,
   "download_url": "https://raw.githubusercontent.com/ShineTools1333/ShineTracker/main/ShineTracker.zip",
   "installer_url": "https://raw.githubusercontent.com/ShineTools1333/ShineTracker/main/ShineTracker.pkg",
-  "installer_sha256": "f94eec0fdfae16984040cc6a8eaaa7d3042f5fce9e86dbbad923d1b170547d58",
+  "installer_sha256": "6efee198b74ce3ee166b6be6ea0ba3ea3cea372fc119998063bea9610815adc9",
   "release_notes": [
-    "Opens the Log Viewer in a smaller default window after install or update.",
-    "Enlarges the calendar icon and keeps its hover glow without a selection ring.",
-    "Renames the visible Profiles controls to Users and labels the user button."
+    "Adds a disclosure arrow to each log entry. Collapsed entries show the project path and billable hours."
   ]
 }
